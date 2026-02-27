@@ -24,6 +24,7 @@ namespace bytebank_ATENDIMENTO.bytebank.Util
             _proximaPosicao++;
         }
 
+        // O método 'VerificarCapacidade' é responsável por verificar se o array interno tem capacidade suficiente para armazenar um determinado número de itens. Se o array for pequeno demais, ele cria um novo array com a capacidade necessária e copia os itens existentes para o novo array.
         private void VerificarCapacidade(int tamanhoNecessario)
         {
             if (_itens.Length>= tamanhoNecessario)

@@ -1,12 +1,13 @@
 ﻿namespace bytebank.Modelos.Conta
 {
+    // 'IComparable' é uma interface que define um método de comparação para objetos do mesmo tipo.
     public class ContaCorrente:IComparable<ContaCorrente>
     {     
        
         public Cliente Titular{get;set;}
         public string Nome_Agencia{ get; set; }
 
-        private int _numero_agencia;
+        private int _numero_agencia; // convenção para campos privados é usar o prefixo "_"
         public int Numero_agencia
         {
             get
@@ -27,7 +28,7 @@
         
         }
 
-        private string _conta;
+        private string _conta; // convenção para campos privados é usar o prefixo "_"
         public string Conta
         {
             get
@@ -111,6 +112,7 @@
             }
         }
 
+        // O método 'CompareTo' é usado para comparar a instância atual da classe 'ContaCorrente' com outra instância do mesmo tipo. Ele retorna um valor inteiro que indica a ordem relativa dos objetos comparados.
         public int CompareTo(ContaCorrente? outro)
         {
             if (outro==null)
@@ -135,7 +137,7 @@
         public ContaCorrente(int numero_agencia)
         {
             Numero_agencia = numero_agencia;
-            Conta = Guid.NewGuid().ToString().Substring(0, 8);
+            Conta = Guid.NewGuid().ToString().Substring(0, 8); // Gerar um número de conta aleatório usando um GUID e pegando os primeiros 8 caracteres
             Titular = new Cliente();
             TotalDeContasCriadas += 1;
         }
@@ -143,6 +145,7 @@
 
         public static int TotalDeContasCriadas { get; set; }
 
+        // O método 'ToString' é uma sobrescrita do método padrão da classe 'Object' que retorna uma representação em string do objeto 'ContaCorrente'. Ele é usado para exibir informações relevantes sobre a conta, como número da conta, número da agência, saldo e informações do titular.
         public override string ToString()
         {
 

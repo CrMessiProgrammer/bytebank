@@ -3,7 +3,7 @@ using bytebank_ATENDIMENTO.bytebank.Exceptions;
 
 namespace bytebank_ATENDIMENTO.bytebank.Atendimento
 {
-    #nullable disable
+    #nullable disable // Desabilita as anotações de nulidade para esta classe
     internal  class ByteBankAtendimento
     {
 
@@ -24,12 +24,12 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
                     Console.Clear();
                     Console.WriteLine("===============================");
                     Console.WriteLine("===       Atendimento       ===");
-                    Console.WriteLine("===1 - Cadastrar Conta      ===");
-                    Console.WriteLine("===2 - Listar Contas        ===");
-                    Console.WriteLine("===3 - Remover Conta        ===");
-                    Console.WriteLine("===4 - Ordenar Contas       ===");
-                    Console.WriteLine("===5 - Pesquisar Conta      ===");
-                    Console.WriteLine("===6 - Sair do Sistema      ===");
+                    Console.WriteLine("===   1 - Cadastrar Conta   ===");
+                    Console.WriteLine("===   2 - Listar Contas     ===");
+                    Console.WriteLine("===   3 - Remover Conta     ===");
+                    Console.WriteLine("===   4 - Ordenar Contas    ===");
+                    Console.WriteLine("===   5 - Pesquisar Conta   ===");
+                    Console.WriteLine("===   6 - Sair do Sistema   ===");
                     Console.WriteLine("===============================");
                     Console.WriteLine("\n\n");
                     Console.Write("Digite a opção desejada: ");
@@ -63,7 +63,7 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
                             EncerrarAplicacao();
                             break;
                         default:
-                            Console.WriteLine("Opcao não implementada.");
+                            Console.WriteLine("Opção não implementada.");
                             break;
                     }
                 }
@@ -76,7 +76,7 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
 
         private void EncerrarAplicacao()
         {
-            Console.WriteLine("... Encerrando a aplicação ...");
+            Console.WriteLine("... Encerrando Aplicação ...");
             Console.ReadKey();
         }
 
@@ -87,8 +87,7 @@ namespace bytebank_ATENDIMENTO.bytebank.Atendimento
             Console.WriteLine("===    PESQUISAR CONTAS     ===");
             Console.WriteLine("===============================");
             Console.WriteLine("\n");
-            Console.Write("Deseja pesquisar por (1) NÚMERO DA CONTA ou (2)CPF TITULAR ou " +
-                " (3) Nº AGÊNCIA : ");
+            Console.Write("Deseja pesquisar por (1)NÚMERO DA CONTA ou (2)CPF TITULAR ou (3)Nº AGÊNCIA: ");
             switch (int.Parse(Console.ReadLine()))
             {
                 case 1:
